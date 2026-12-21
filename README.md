@@ -1,5 +1,7 @@
 # CoreVideo Volt
 
+> Source installation. The [changelog](CHANGELOG.md) distinguishes versioned features from unreleased changes. Confirm the target room and playout integration before using a rundown on air.
+
 **[Volt product page](https://corevideo.io/volt/)**
 
 Volt is the CoreVideo show session. One asset ID runs through MAM, storage, transcoding, orchestration, and distribution.
